@@ -1,0 +1,15 @@
+name: ChessSMP
+version: 1.0.0
+main: com.chesssmp.ChessSMP
+api-version: '1.21'
+author: ChessSMP
+description: Chess pieces with custom abilities, energy, and checkmate bans.
+commands:
+  chess:
+    description: ChessSMP main command
+    usage: /chess help
+    aliases: [csmp]
+permissions:
+  chesssmp.admin:
+    description: Access to ChessSMP admin commands
+    default: op

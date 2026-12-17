@@ -1,0 +1,17 @@
+# ---------------- ChessSMP config ----------------
+start-energy: 3            # energy everyone starts with
+max-energy: 8              # energy cap
+roll-at-energy: 5          # reaching this energy rolls your first random piece
+ultimate-at-energy: 8      # energy needed to use the 3rd (ultimate) ability
+energy-per-kill: 1         # energy gained for killing a player
+energy-lost-on-death: 1    # energy lost when you die
+lose-energy-on-any-death: true   # false = only lose energy when killed by a player
+revive-energy: 3           # energy a revived player comes back with
+
+# The first player to ever roll a piece gets an upgraded version of it forever.
+# Anyone who re-rolls back into a piece they have unlocked upgrades for keeps it.
+upgrade:
+  power-multiplier: 1.25   # ability damage/duration/range multiplier
+  cooldown-multiplier: 0.85
+
+recipes-enabled: true      # crafting recipes for Revive Token and Reroll Token
